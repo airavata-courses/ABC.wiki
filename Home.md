@@ -92,9 +92,13 @@ Steps to start the UI:
 2. npm install
 3. npm start
 
+NOTE: You may have to update `web-ui/src/_constants/project.constants.js` with appropriate URLs.
+
 If you are stuck anywhere, please let us know. :)
 
-Contacts:
+## Contacts:
 Akash B. Sheth: absheth@iu.edu
+
 Bhushan Malgaonkar: bmalgaon@iu.edu
+
 Chetan Patil: cpatil@iu.edu
