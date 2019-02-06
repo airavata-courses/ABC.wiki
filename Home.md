@@ -57,7 +57,8 @@ Windows:
   * Start Apache and MySQL
   * Verify by opening http://localhost:8080/phpmyadmin/
 * In phpmyadmin, create database with name=”node_mysql” and collation_type=””latin1_swedish_ci”
-
+5. **Node.js**
+  * Download and Install from https://nodejs.org/en/download/
 
 ### Tweet Management Service:
 * Uses: Java 8, Maven, MongoDB
@@ -106,6 +107,7 @@ Following are the requirements for the News Service
      * MacOS: `brew install pip`
      * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
      * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
+     * Windows: pip comes pre-installed with Python 3.x
 
 Steps to run the news service:
 1. pip install virtualenv
