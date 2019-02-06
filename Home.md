@@ -38,7 +38,26 @@ sudo apt install maven
 3. Java:
 sudo apt install openjdk-8-jdk
 ```
-### User Management Service:
+
+Windows:
+1. **MongoDB**
+* Download and Install MongoDB community server from https://www.mongodb.com/download-center/community
+  * Install MongoDB as a local service. Provide windows credentials.
+2. **Maven**
+* Follow instruction on https://maven.apache.org/install.html to setup Maven
+3. **Java**
+* Download and Install Java JDK from https://www.oracle.com/technetwork/java/javase/downloads/index.html
+4. **MySQL server**
+* Download xampp from https://www.apachefriends.org/download.html
+* Start Apache and MySQL
+* Verify by opening http://localhost/phpmyadmin/
+* If there is an error starting Apache service
+  * Press Config in front of Apache and open httpd.conf
+  * Change Listen 80 to Listen 8080
+  * Start Apache and MySQL
+  * Verify by opening http://localhost:8080/phpmyadmin/
+* In phpmyadmin, create database with name=”node_mysql” and collation_type=””latin1_swedish_ci”
+
 
 ### Tweet Management Service:
 * Uses: Java 8, Maven, MongoDB
@@ -62,6 +81,22 @@ sudo apt install openjdk-8-jdk
   3. mvn package
   4. java -jar ABC/FeedService/target/feedservice-*.jar
   ```
+
+### User Management Service:
+* Uses: Nodejs, MySQL
+* Run Strategy:
+  * Start Apache and MySQL services and setup database as mentioned above.
+  * Then run following commands.
+  ```
+  git clone https://github.com/airavata-courses/ABC.git
+  cd ABC/
+  git checkout develop-user-management-service
+
+  npm install
+  npm start
+  ```
+  * You can run unit tests using ``` npm test ```
+
 
 ### News Service:
 
