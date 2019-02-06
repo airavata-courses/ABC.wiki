@@ -80,6 +80,7 @@ Steps to run the news service:
 5. export NEWS_API_KEY="<<API_KEY>>" (Please contact us for the key)
 6. python news-application.py
 
+### User interface
 Once you have all of the three services up and running, kindly proceed with the UI part.
 Requirements:
 1. npm/node
