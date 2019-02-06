@@ -72,6 +72,7 @@ Following are the requirements for the News Service
      * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
      * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
 
+Steps to run the news service:
 1. pip install virtualenv
 2. python -m virtualenv flask_env
 3. source flask_env/bin/activate
