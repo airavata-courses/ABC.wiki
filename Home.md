@@ -43,7 +43,11 @@ sudo apt install openjdk-8-jdk
 ### Tweet Management Service:
 * Uses: Java 8, Maven, MongoDB
 * Run Strategy:
-
+  ```
+  git clone https://github.com/airavata-courses/ABC.git
+  cd ABC/
+  git checkout develop-feed-service
+  ```
   Mac:
   ```
   1. brew services start mongodb
