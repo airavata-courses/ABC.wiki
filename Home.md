@@ -11,7 +11,7 @@ Architecture:
 ## User Story:
 1. User will be able to create Tweets once logged in
 2. One will be able to search for other users and follow them
-3. Top tweets will appear on feed based on follow interests of user.
+3. Tweets will appear in the feed based on the users they follow.
 4. Current news trends will be displayed to user
 
 ## Installation:
@@ -64,3 +64,35 @@ sudo apt install openjdk-8-jdk
   ```
 
 ### News Service:
+
+Following are the requirements for the News Service
+1. Python: 3.x
+2. * Installing pip 
+     * MacOS: `brew install pip`
+     * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
+     * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
+
+1. pip install virtualenv
+2. python -m virtualenv flask_env
+3. source flask_env/bin/activate
+4. pip install -r requirements.txt
+5. export NEWS_API_KEY="<<API_KEY>>" (Please contact us for the key)
+6. python news-application.py
+
+Once you have all of the three services up and running, kindly proceed with the UI part.
+Requirements:
+1. npm/node
+2. Once you have npm installed, install react as follows:
+    * npm install -g create-react-app
+
+Steps to start the UI:
+1. cd web-ui
+2. npm install
+3. npm start
+
+If you are stuck anywhere, please let us know. :)
+
+Contacts:
+Akash B. Sheth: absheth@iu.edu
+Bhushan Malgaonkar: bmalgaon@iu.edu
+Chetan Patil: cpatil@iu.edu
