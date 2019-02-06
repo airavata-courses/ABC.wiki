@@ -68,6 +68,10 @@ Windows:
   cd ABC/
   git checkout develop-feed-service
   ```
+  Once mongo is up and running create DB and required collections using:
+  ```
+  mongo feed-db --eval 'db.createCollection("tweets"); db.createCollection("tweetLikes");'
+  ```
   Mac:
   ```
   1. brew services start mongodb
