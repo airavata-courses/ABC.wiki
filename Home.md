@@ -131,8 +131,6 @@ Once you have all of the three services up and running, kindly proceed with the 
 
 Requirements:
 1. npm/node
-2. Once you have npm installed, install react as follows:
-    * npm install -g create-react-app
 
 Steps to start the UI:
 1. git clone --single-branch --branch develop-web-ui https://github.com/airavata-courses/ABC.git
