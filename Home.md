@@ -64,9 +64,8 @@ Windows:
 * Uses: Java 8, Maven, MongoDB
 * Run Strategy:
   ```
-  git clone https://github.com/airavata-courses/ABC.git
+  git clone --single-branch --branch develop-feed-service https://github.com/airavata-courses/ABC.git 
   cd ABC/
-  git checkout develop-feed-service
   ```
   Once mongo is up and running create DB and required collections using:
   ```
@@ -93,10 +92,8 @@ Windows:
   * Start Apache and MySQL services and setup database as mentioned above.
   * Then run following commands.
   ```
-  git clone https://github.com/airavata-courses/ABC.git
+  git clone --single-branch --branch develop-user-management-service https://github.com/airavata-courses/ABC.git
   cd ABC/
-  git checkout develop-user-management-service
-
   npm install
   npm start
   ```
@@ -112,8 +109,12 @@ Following are the requirements for the News Service
      * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
      * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
      * Windows: pip comes pre-installed with Python 3.x
+3. Cloning Repo
+   * git clone --single-branch --branch develop-news-service https://github.com/airavata-courses/ABC.git
+   * cd ABC/
 
 Steps to run the news service:
+```
 1. pip install virtualenv
 2. python -m virtualenv flask_env
 3. source flask_env/bin/activate
@@ -122,6 +123,7 @@ Windows : ./flask_env/bin/activate
 5. export NEWS_API_KEY="<<API_KEY>>" (Please contact us for the key)
 Windows : SET NEWS_API_KEY="<<API_KEY>>"
 6. python news-application.py
+```
 
 ### User interface
 Once you have all of the three services up and running, kindly proceed with the UI part.
@@ -132,9 +134,10 @@ Requirements:
     * npm install -g create-react-app
 
 Steps to start the UI:
-1. cd web-ui
-2. npm install
-3. npm start
+1. git clone --single-branch --branch develop-web-ui https://github.com/airavata-courses/ABC.git
+2. cd ABC/web-ui
+3. npm install
+4. npm start
 
 NOTE: You may have to update `web-ui/src/_constants/project.constants.js` with appropriate URLs.
 
