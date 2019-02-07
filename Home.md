@@ -85,6 +85,7 @@ Windows:
   3. mvn package
   4. java -jar ABC/FeedService/target/feedservice-*.jar
   ```
+Note:  If you get any error for * in step 4, navigate to ABC/FeedService/target/ and use the name ending with .jar
 
 ### User Management Service:
 * Uses: Nodejs, MySQL
