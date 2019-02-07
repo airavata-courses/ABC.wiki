@@ -117,7 +117,7 @@ Steps to run the news service:
 1. pip install virtualenv
 2. python -m virtualenv flask_env
 3. source flask_env/bin/activate
-Windows : flask_env/bin/activate
+Windows : ./flask_env/bin/activate
 4. pip install -r requirement.txt
 5. export NEWS_API_KEY="<<API_KEY>>" (Please contact us for the key)
 Windows : SET NEWS_API_KEY="<<API_KEY>>"
@@ -125,6 +125,7 @@ Windows : SET NEWS_API_KEY="<<API_KEY>>"
 
 ### User interface
 Once you have all of the three services up and running, kindly proceed with the UI part.
+
 Requirements:
 1. npm/node
 2. Once you have npm installed, install react as follows:
