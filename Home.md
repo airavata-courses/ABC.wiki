@@ -24,6 +24,7 @@ Mac:
 1. MongoDB: brew install mongodb
 2. Maven: brew install maven
 3. Java: brew cask install java
+4. MySql: brew install mysql
 ```
 Debian:
 
@@ -37,6 +38,8 @@ sudo apt-get install -y mongodb-org
 sudo apt install maven
 3. Java:
 sudo apt install openjdk-8-jdk
+4. MySql:
+sudo apt-get install mysql-server
 ```
 
 Windows:
@@ -100,6 +103,7 @@ Note:  If you get any error for * in step 4, navigate to ABC/FeedService/target/
   ```
   * You can run unit tests using ``` npm test ```
 
+  * Note: In case if you're using dedicated MySql on any OS you'll need to change the port to 3306 in config/connection.js file
 
 ### News Service:
 
