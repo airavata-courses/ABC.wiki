@@ -138,7 +138,7 @@ Steps to start the UI:
 3. npm install
 4. npm start
 
-NOTE: You may have to update `web-ui/src/_constants/project.constants.js` with appropriate URLs.
+NOTE: If you are deploying services on different machines, you may have to update `web-ui/src/_constants/project.constants.js` with appropriate hostnames (no need to changes the ports).
 
 If you are stuck anywhere, please let us know. :)
 
