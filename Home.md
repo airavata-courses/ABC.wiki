@@ -51,15 +51,10 @@ Windows:
 3. **Java**
 * Download and Install Java JDK from https://www.oracle.com/technetwork/java/javase/downloads/index.html
 4. **MySQL server**
-* Download xampp from https://www.apachefriends.org/download.html
-* Start Apache and MySQL
-* Verify by opening http://localhost/phpmyadmin/
-* If there is an error starting Apache service
-  * Press Config in front of Apache and open httpd.conf
-  * Change Listen 80 to Listen 8080
-  * Start Apache and MySQL
-  * Verify by opening http://localhost:8080/phpmyadmin/
-* In phpmyadmin, create database with name=”node_mysql” and collation_type=””latin1_swedish_ci”
+* Install MySQL server if you don't have it already.
+* Update config/connection.json with appropriate data. (branch: develop-user-management-service)
+* Start MySQL server
+* Create database with name=”node_mysql”
 5. **Node.js**
   * Download and Install from https://nodejs.org/en/download/
 
