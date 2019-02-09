@@ -52,7 +52,7 @@ Windows:
 * Download and Install Java JDK from https://www.oracle.com/technetwork/java/javase/downloads/index.html
 4. **MySQL server**
 * Install MySQL server if you don't have it already.
-* Update config/connection.json with appropriate data. (branch: develop-user-management-service)
+* Update config/connection.json with appropriate data (host, port, username, and password). You can find this find in the branch: develop-user-management-service
 * Start MySQL server
 * Create database with name=”node_mysql”
 5. **Node.js**
