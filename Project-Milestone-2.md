@@ -14,7 +14,15 @@ Architecture:
 4. Current news trends will be displayed to user
 
 ## Improvements from Project - 1:
+* API Gateway:
+
+* Consul:
+
+* Email Service:
+
+* CI/CD:
 
 ## Walkthrough:
 
-## Challenges faced
+
+## Challenges faced:
