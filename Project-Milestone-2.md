@@ -18,9 +18,9 @@ Architecture:
 
 * Consul:
 
-* Email Service:
+* Email Service: This is the new service based on NodeJS which emails user whenever there is a new registration on the system
 
-* CI/CD:
+* CI/CD: We've used Jenkins for CI/CD. Whenever there is commit to a specific branch the microservice on that branch will be built and deployed over Jetstream VM's. 
 
 ## Walkthrough:
 
