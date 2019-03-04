@@ -1,5 +1,8 @@
 Welcome to the ABC wiki!
 
+You can access the app here
+http://149.165.169.38:3000/login
+
 Initial concept (Napkin diagram):
 
 ![napkin diagram](https://user-images.githubusercontent.com/11805422/52318499-c34bce80-2992-11e9-8b50-0f2b5ad3496c.png)
