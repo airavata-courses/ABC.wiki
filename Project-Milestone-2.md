@@ -9,6 +9,7 @@ Initial concept (Napkin diagram):
 
 Architecture:
 
+![architecture](https://user-images.githubusercontent.com/6957870/53705321-8936e680-3df1-11e9-8fef-1d0d86dcd2b4.png)
 
 ## User Story:
 1. User will be able to create Tweets once logged in
