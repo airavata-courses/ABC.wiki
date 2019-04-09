@@ -51,7 +51,7 @@
 </details>
 
 <details>
-<summary> Generate feed (3 Instances, 2000 requests)</summary>
+<summary> Generate feed (3 Instances, 3000 requests)</summary>
 
 ![graph](https://user-images.githubusercontent.com/6957870/55825818-b8b5ce80-5ad4-11e9-94c5-35ecb5dc1ace.PNG)
 
@@ -60,3 +60,37 @@
 ![summary](https://user-images.githubusercontent.com/6957870/55825825-bb182880-5ad4-11e9-8ef7-28839a1b8edd.PNG)
 
 </details>
+
+<details>
+<summary> Get news (3 Instances, 1000 requests)</summary>
+
+![graph](https://user-images.githubusercontent.com/6957870/55825931-e69b1300-5ad4-11e9-946a-f3ffe0d31998.PNG)
+
+![response time](https://user-images.githubusercontent.com/6957870/55825935-e7cc4000-5ad4-11e9-8f1e-0062744373b8.PNG)
+
+![summary](https://user-images.githubusercontent.com/6957870/55825942-eac73080-5ad4-11e9-8807-a92a56125983.PNG)
+
+</details>
+
+<details>
+<summary> Get news (3 Instances, 2000 requests)</summary>
+
+![graph](https://user-images.githubusercontent.com/6957870/55825969-f6b2f280-5ad4-11e9-9d5b-b95e9ad8bacf.PNG)
+
+![response time](https://user-images.githubusercontent.com/6957870/55825970-f7e41f80-5ad4-11e9-816b-fb1ef4dda8b5.PNG)
+
+![summary](https://user-images.githubusercontent.com/6957870/55825972-f87cb600-5ad4-11e9-9bc4-72376c5470bf.PNG)
+
+</details>
+
+<details>
+<summary> Get news (3 Instances, 3000 requests)</summary>
+
+![graph](https://user-images.githubusercontent.com/6957870/55825998-029eb480-5ad5-11e9-953c-d386d045689a.PNG)
+
+![response time](https://user-images.githubusercontent.com/6957870/55826004-07636880-5ad5-11e9-8a16-a4188007f2e2.PNG)
+
+![summary](https://user-images.githubusercontent.com/6957870/55826015-092d2c00-5ad5-11e9-82ed-f37cc44451a6.PNG)
+
+</details>
+
