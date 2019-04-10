@@ -151,3 +151,7 @@
 
 </details>
 
+<details>
+<summary> Get news (5 Instances, 3000 requests)</summary>
+
+</details>
