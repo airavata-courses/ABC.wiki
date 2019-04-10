@@ -8,6 +8,19 @@
 ![summary](https://user-images.githubusercontent.com/6957870/55774802-aef48280-5a64-11e9-9bad-a449ebf634cd.PNG)
 </details>
 
+
+<details>
+<summary> Login (5 Instances, 1000 requests)</summary>
+
+![graph](https://user-images.githubusercontent.com/6957870/55890896-9037de00-5b81-11e9-857f-ccfe4d267a12.PNG)
+
+![response time](https://user-images.githubusercontent.com/6957870/55890902-91690b00-5b81-11e9-95c0-6adae6262d7f.PNG)
+
+![summary](https://user-images.githubusercontent.com/6957870/55890911-9332ce80-5b81-11e9-92b9-d28db0f4cc83.PNG)
+
+</details>
+
+
 <details>
 <summary> Login (3 Instances, 2000 requests)</summary>
 
@@ -16,6 +29,17 @@
 ![response](https://user-images.githubusercontent.com/6957870/55774819-ca5f8d80-5a64-11e9-8b81-a48f32a83400.PNG)
 
 ![summary](https://user-images.githubusercontent.com/6957870/55774821-cb90ba80-5a64-11e9-9444-aebb4dabbf5c.PNG)
+</details>
+
+<details>
+<summary> Login (5 Instances, 2000 requests)</summary>
+
+![graph](https://user-images.githubusercontent.com/6957870/55891010-cbd2a800-5b81-11e9-91b5-708d6fc2c3b6.PNG)
+
+![response time](https://user-images.githubusercontent.com/6957870/55891014-cd03d500-5b81-11e9-8770-f63f068cf2bf.PNG)
+
+![summary](https://user-images.githubusercontent.com/6957870/55891018-cecd9880-5b81-11e9-8f13-bff4dbe743f3.PNG)
+
 </details>
 
 <details>
