@@ -2,3 +2,17 @@ Architecture Diagram:
 
 ![image](https://user-images.githubusercontent.com/11805422/56792131-da060280-67d6-11e9-845c-e9e4bb114f29.png)
 
+## Tasks Accomplished
+*  OpenID Authentication (Google login)
+*  Setup HAProxy on IU & TACC
+*  Setup Blue-Green deployment on Kubernetes
+*  Setup CI/CD to automate Blue-Green deployment
+
+### OpenID Authentication (Google login)
+
+Users are able to log in either with username/password or with their Google accounts. We have integrated Google OpenID connect with our existing authentication system. We use the unique identifier given by Google to bind users with the rest of the system. First-time user logs in using Google a new account will be created tracking his tweets and relationships, so that next time he logs in, he can see all his activity in the system.
+
+### Setup HAProxy for IU & TACC
+
+We have setup HAProxy for Blue-Green deployment. In haproxy.cfg we mark one of the clouds as a backup. Whenever a new change is to be pushed, we first deploy it on the backup cloud. If everything seems to work fine then we update the haproxy.cfg file marking the current backup cloud as the live one. Clouds alternated between backup and live when changes are pushed. 
+The proxy is setup on a separate node outside both kubernetes networks which ensures proxy server stays alive even if one of the networks goes down. 
