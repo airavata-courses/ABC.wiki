@@ -24,7 +24,8 @@ There are 2 main pipelines, one associated with IU and other with TACC (blue and
 Another pipeline looks into haproxy.cfg file and takes decision on which pipeline to execute, and on successful deployment updated the file to point to updated deployment. 
 
 
-# Nodes
+# Addresses
+* UI: http://149.165.169.38:3000/login
 * Jenkins: http://149.165.156.122:8080/login
 * HAproxy: 149.165.168.159
 * Kubemaster IU: 149.165.169.214
