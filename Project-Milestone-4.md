@@ -4,8 +4,7 @@ Architecture Diagram:
 
 ## Tasks Accomplished
 *  OpenID Authentication (Google login)
-*  Setup HAProxy on IU & TACC
-*  Setup Blue-Green deployment on Kubernetes
+*  Setup HAProxy for Blue-Green deployment
 *  Setup CI/CD to automate Blue-Green deployment
 
 ### OpenID Authentication (Google login)
@@ -17,3 +16,9 @@ Users are able to log in either with username/password or with their Google acco
 We have setup HAProxy for Blue-Green deployment. In haproxy.cfg we mark one of the clouds as a backup. Whenever a new change is to be pushed, we first deploy it on the backup cloud. If everything seems to work fine then we update the haproxy.cfg file marking the current backup cloud as the live one. Clouds alternated between backup and live when changes are pushed. 
 
 The proxy is setup on a separate node outside both kubernetes networks which ensures proxy server stays alive even if one of the networks goes down. 
+
+### Setup CI/CD to automate Blue-Green deployment
+
+There are 2 main pipelines, one associated with IU and other with TACC (blue and green) which deploy the entire service using kubernetes. Each pipeline is composed of several Jenkins project each dedicated to deploying individual microservice, such that there are two Jenkins projects for each microservice. 
+
+Another pipeline looks into haproxy.cfg file and takes decision on which pipeline to execute. 
