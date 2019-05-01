@@ -22,3 +22,9 @@ The proxy is setup on a separate node outside both kubernetes networks which ens
 There are 2 main pipelines, one associated with IU and other with TACC (blue and green) which deploy the entire service using kubernetes. Each pipeline is composed of several Jenkins project each dedicated to deploying individual microservice, such that there are two Jenkins projects for each microservice. 
 
 Another pipeline looks into haproxy.cfg file and takes decision on which pipeline to execute, and on successful deployment updated the file to point to updated deployment. 
+
+
+# Nodes
+* haproxy: 149.165.168.159
+* kubemaster IU: 149.165.169.214
+* kubemaster TACC: 129.114.16.91
