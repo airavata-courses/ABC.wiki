@@ -27,6 +27,6 @@ Another pipeline looks into haproxy.cfg file and takes decision on which pipelin
 # Addresses
 * UI: http://149.165.169.38:3000/login
 * Jenkins: http://149.165.156.122:8080/login
-* HAproxy: 149.165.168.159
+* HAproxy: http://149.165.168.159:32700: someuser - password
 * Kubemaster IU: 149.165.169.214
 * Kubemaster TACC: 129.114.16.91
